@@ -1,71 +1,57 @@
-:root {
-  --bg: #070d16;
-  --surface: #0e1a2b;
-  --surface-2: #14253d;
-  --text: #e8f1f8;
-  --muted: #9bb3c9;
-  --aurora-green: #2ee6a8;
-  --aurora-cyan: #38bdf8;
-  --aurora-violet: #8b5cf6;
-  --border: rgba(155, 179, 201, 0.18);
-}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aurora Borealis Transport | Virtual Trucking Company</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="index.html">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">AURORA BOREALIS TRANSPORT</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="routes.html">Routes</a></li>
+          <li><a href="drivers.html">Drivers</a></li>
+          <li><a href="rules.html">Rules</a></li>
+          <li><a href="join.html">Join Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+  <main class="container">
+    <section class="hero">
+      <h1>Long-Haul Precision Under Northern Skies</h1>
+      <p>
+        Aurora Borealis Transport is a community-driven virtual trucking company focused on
+        clean convoys, realistic dispatch logs, and Nordic-to-continental freight operations.
+      </p>
+      <a class="btn" href="join.html">Apply as a Driver</a>
+    </section>
 
-body {
-  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-  background: radial-gradient(circle at 20% 0%, rgba(46, 230, 168, 0.12), transparent 45%),
-              radial-gradient(circle at 80% 10%, rgba(139, 92, 246, 0.14), transparent 40%),
-              var(--bg);
-  color: var(--text);
-  line-height: 1.6;
-}
+    <section class="grid" aria-label="Company highlights">
+      <article class="card">
+        <h2>Hub Operations</h2>
+        <p class="muted">Primary hubs across Oslo, Tromsø, Gothenburg, and Rotterdam.</p>
+      </article>
+      <article class="card">
+        <h2>Telemetry Logging</h2>
+        <p class="muted">Track jobs, fuel economy, and on-time deliveries with your preferred hub.</p>
+      </article>
+      <article class="card">
+        <h2>Weekly Convoys</h2>
+        <p class="muted">Organized escort lanes, clear radio discipline, and route briefings.</p>
+      </article>
+    </section>
+  </main>
 
-.container { width: min(1120px, 92%); margin: 0 auto; }
-
-.site-header {
-  position: sticky; top: 0; z-index: 10;
-  backdrop-filter: blur(10px);
-  background: rgba(7, 13, 22, 0.82);
-  border-bottom: 1px solid var(--border);
-}
-
-.nav-wrap {
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 0.9rem 0; gap: 1rem;
-}
-
-.brand { color: var(--text); text-decoration: none; font-weight: 700; letter-spacing: 0.04em; }
-
-.nav-links { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; }
-.nav-links a {
-  color: var(--muted); text-decoration: none; font-size: 0.95rem;
-  padding: 0.35rem 0.6rem; border-radius: 6px;
-}
-.nav-links a.active, .nav-links a:hover {
-  color: var(--text); background: var(--surface-2);
-}
-
-.hero { padding: 4.5rem 0 3rem; }
-.hero h1 { font-size: clamp(2rem, 4.5vw, 3.4rem); line-height: 1.15; margin-bottom: 1rem; }
-.hero p { color: var(--muted); max-width: 62ch; margin-bottom: 1.75rem; }
-
-.btn {
-  display: inline-block; padding: 0.75rem 1.25rem; border-radius: 8px;
-  text-decoration: none; font-weight: 600;
-  background: linear-gradient(135deg, var(--aurora-green), var(--aurora-cyan));
-  color: #041018;
-}
-
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 2rem 0; }
-.card {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: 12px; padding: 1.25rem;
-}
-.card h2, .card h3 { margin-bottom: 0.5rem; font-size: 1.15rem; }
-.muted { color: var(--muted); }
-
-.site-footer {
-  margin-top: 4rem; padding: 2rem 0;
-  border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem;
-}
+  <footer class="site-footer">
+    <div class="container">Aurora Borealis Transport VTC — Built on GitHub Pages.</div>
+  </footer>
+  <script src="assets/js/nav.js"></script>
+</body>
+</html>
