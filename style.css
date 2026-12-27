@@ -1,57 +1,21 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Aurora Borealis Transport | Virtual Trucking Company</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
-</head>
-<body data-page="index.html">
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">AURORA BOREALIS TRANSPORT</a>
-      <nav aria-label="Primary">
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="fleet.html">Fleet</a></li>
-          <li><a href="routes.html">Routes</a></li>
-          <li><a href="drivers.html">Drivers</a></li>
-          <li><a href="rules.html">Rules</a></li>
-          <li><a href="join.html">Join Us</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+.eyebrow { color: var(--aurora-green); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.5rem; }
+.page-head { padding: 3rem 0 1rem; }
+.page-head h1 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); margin-bottom: 0.4rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+.btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+.stat-value { font-size: 1.75rem; font-weight: 700; color: var(--aurora-cyan); margin-bottom: 0.25rem; }
+.table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; }
+.badge { display: inline-block; padding: 0.2rem 0.55rem; border-radius: 999px; font-size: 0.8rem; background: rgba(46, 230, 168, 0.16); color: var(--aurora-green); }
+.list { padding-left: 1.15rem; display: grid; gap: 0.4rem; }
+.nav-toggle { display: none; background: var(--surface-2); color: var(--text); border: 1px solid var(--border); padding: 0.45rem 0.75rem; border-radius: 6px; cursor: pointer; }
 
-  <main class="container">
-    <section class="hero">
-      <h1>Long-Haul Precision Under Northern Skies</h1>
-      <p>
-        Aurora Borealis Transport is a community-driven virtual trucking company focused on
-        clean convoys, realistic dispatch logs, and Nordic-to-continental freight operations.
-      </p>
-      <a class="btn" href="join.html">Apply as a Driver</a>
-    </section>
-
-    <section class="grid" aria-label="Company highlights">
-      <article class="card">
-        <h2>Hub Operations</h2>
-        <p class="muted">Primary hubs across Oslo, Tromsø, Gothenburg, and Rotterdam.</p>
-      </article>
-      <article class="card">
-        <h2>Telemetry Logging</h2>
-        <p class="muted">Track jobs, fuel economy, and on-time deliveries with your preferred hub.</p>
-      </article>
-      <article class="card">
-        <h2>Weekly Convoys</h2>
-        <p class="muted">Organized escort lanes, clear radio discipline, and route briefings.</p>
-      </article>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">Aurora Borealis Transport VTC — Built on GitHub Pages.</div>
-  </footer>
-  <script src="assets/js/nav.js"></script>
-</body>
-</html>
+@media (max-width: 760px) {
+  .nav-toggle { display: inline-block; }
+  .nav-wrap { flex-wrap: wrap; }
+  nav { display: none; width: 100%; }
+  nav.open { display: block; }
+  .nav-links { flex-direction: column; gap: 0.35rem; padding-top: 0.5rem; }
+}
