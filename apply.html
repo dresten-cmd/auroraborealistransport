@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply | Aurora Borealis Transport</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="aurora-canvas"></canvas>
+  <div class="sky-overlay"></div>
+
+  <header class="navbar">
+    <nav class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ABT</span>
+        <span>Aurora Borealis Transport</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="fleet.html" class="">Fleet</a></li>
+        <li><a href="convoys.html" class="">Convoys</a></li>
+        <li><a href="leaderboard.html" class="">Leaderboard</a></li>
+        <li><a href="apply.html" class="active">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="page-header">
+        <span class="pill">Join Our Convoy</span>
+        <h1>Driver Application</h1>
+        <p class="lead">Ready to haul beneath the aurora? Complete the short application below to start your onboarding.</p>
+      </div>
+
+      <div class="card form-card">
+        <form id="driver-application-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="driver-name">In-Game Name / Callsign</label>
+              <input id="driver-name" type="text" placeholder="e.g., NorthernHauler" required />
+            </div>
+            <div class="form-group">
+              <label for="discord-tag">Discord Username</label>
+              <input id="discord-tag" type="text" placeholder="e.g., northernhauler" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="primary-sim">Primary Simulator</label>
+              <select id="primary-sim" required>
+                <option value="ETS2">Euro Truck Simulator 2 (ETS2)</option>
+                <option value="ATS">American Truck Simulator (ATS)</option>
+                <option value="Both ETS2 & ATS">Both ETS2 &amp; ATS</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="experience">Approximate Hours Logged</label>
+              <select id="experience" required>
+                <option value="Under 50 hrs">Under 50 hours</option>
+                <option value="50 - 250 hrs">50 &ndash; 250 hours</option>
+                <option value="250 - 1000 hrs">250 &ndash; 1,000 hours</option>
+                <option value="1000+ hrs">1,000+ hours</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Tell us about your favorite truck or route</label>
+            <textarea id="notes" rows="4" placeholder="Favorite chassis, steering wheel/controller setup, or why you want to join ABT..."></textarea>
+          </div>
+
+          <div class="checkbox-group">
+            <input id="rules-check" type="checkbox" required />
+            <label for="rules-check" style="margin:0; font-weight:400;">I agree to follow TruckersMP rules, maintain professional radio etiquette during convoys, and represent Aurora Borealis Transport respectfully.</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;">Submit Driver Application</button>
+        </form>
+
+        <div id="application-status" class="status-banner"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="fleet.html">Fleet</a>
+      <a href="convoys.html">Convoys</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="apply.html">Apply Now</a>
+    </div>
+    <p>&copy; 2026 Aurora Borealis Transport (ABT) &mdash; Virtual Trucking Company for ETS2 &amp; ATS. Driven Beneath the Northern Lights.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

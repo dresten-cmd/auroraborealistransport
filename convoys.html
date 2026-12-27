@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Convoys | Aurora Borealis Transport</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="aurora-canvas"></canvas>
+  <div class="sky-overlay"></div>
+
+  <header class="navbar">
+    <nav class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ABT</span>
+        <span>Aurora Borealis Transport</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="fleet.html" class="">Fleet</a></li>
+        <li><a href="convoys.html" class="active">Convoys</a></li>
+        <li><a href="leaderboard.html" class="">Leaderboard</a></li>
+        <li><a href="apply.html" class="">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="page-header">
+        <span class="pill">Live Schedule</span>
+        <h1>Upcoming Official Convoys</h1>
+        <p class="lead">Join our convoy leads on TruckersMP every week. Reserve your slot below—your RSVP is saved locally in your browser.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag tag-ets">ETS2 &bull; TruckersMP Sim 1</span>
+          <h3>Arctic Circle Express</h3>
+          <p>A scenic night run under clear northern skies departing Bergen with a scheduled rest stop at Oslo Fjord.</p>
+          <ul class="spec-list">
+            <li><span>Date</span><strong>Sat, Jan 2, 2027</strong></li>
+            <li><span>Meetup / Depart</span><strong>19:00 / 19:30 UTC</strong></li>
+            <li><span>Route</span><strong>Bergen &rarr; Stockholm</strong></li>
+            <li><span>Distance</span><strong>940 km</strong></li>
+            <li><span>Confirmed Drivers</span><strong id="count-convoy-1">28</strong></li>
+          </ul>
+          <div style="margin-top: 1.25rem;">
+            <button class="btn btn-primary btn-rsvp" data-convoy-id="convoy-1" style="width:100%;">RSVP to Convoy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-ats">ATS &bull; TruckersMP US</span>
+          <h3>Cascade Mountain Haul</h3>
+          <p>Heavy lumber and construction supply run cutting through mountain passes at dusk.</p>
+          <ul class="spec-list">
+            <li><span>Date</span><strong>Sun, Jan 10, 2027</strong></li>
+            <li><span>Meetup / Depart</span><strong>01:00 / 01:30 UTC</strong></li>
+            <li><span>Route</span><strong>Seattle &rarr; Bozeman</strong></li>
+            <li><span>Distance</span><strong>1,180 km</strong></li>
+            <li><span>Confirmed Drivers</span><strong id="count-convoy-2">19</strong></li>
+          </ul>
+          <div style="margin-top: 1.25rem;">
+            <button class="btn btn-primary btn-rsvp" data-convoy-id="convoy-2" style="width:100%;">RSVP to Convoy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag">Joint Event &bull; All Welcome</span>
+          <h3>Baltic Twilight Run</h3>
+          <p>Public partner convoy featuring escort vehicles, radio dispatch, and synchronized departure slots.</p>
+          <ul class="spec-list">
+            <li><span>Date</span><strong>Sat, Jan 16, 2027</strong></li>
+            <li><span>Meetup / Depart</span><strong>18:30 / 19:00 UTC</strong></li>
+            <li><span>Route</span><strong>Helsinki &rarr; Riga</strong></li>
+            <li><span>Distance</span><strong>620 km</strong></li>
+            <li><span>Confirmed Drivers</span><strong id="count-convoy-3">41</strong></li>
+          </ul>
+          <div style="margin-top: 1.25rem;">
+            <button class="btn btn-primary btn-rsvp" data-convoy-id="convoy-3" style="width:100%;">RSVP to Convoy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="fleet.html">Fleet</a>
+      <a href="convoys.html">Convoys</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="apply.html">Apply Now</a>
+    </div>
+    <p>&copy; 2026 Aurora Borealis Transport (ABT) &mdash; Virtual Trucking Company for ETS2 &amp; ATS. Driven Beneath the Northern Lights.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

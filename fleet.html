@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fleet | Aurora Borealis Transport</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="aurora-canvas"></canvas>
+  <div class="sky-overlay"></div>
+
+  <header class="navbar">
+    <nav class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ABT</span>
+        <span>Aurora Borealis Transport</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="fleet.html" class="active">Fleet</a></li>
+        <li><a href="convoys.html" class="">Convoys</a></li>
+        <li><a href="leaderboard.html" class="">Leaderboard</a></li>
+        <li><a href="apply.html" class="">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="page-header">
+        <span class="pill">ABT Official Fleet</span>
+        <h1>Engineered for the Long Haul</h1>
+        <p class="lead">Explore our standardized European and North American divisions, each tuned for stability, fuel economy, and winter mountain climbs.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Divisions</button>
+        <button class="filter-btn" data-filter="ets2">ETS2 (Europe)</button>
+        <button class="filter-btn" data-filter="ats">ATS (North America)</button>
+        <button class="filter-btn" data-filter="heavy">Heavy Haul</button>
+      </div>
+
+      <div class="grid-3">
+        <div class="card" data-category="ets2">
+          <span class="tag tag-ets">ETS2 &bull; Flagship</span>
+          <h3>Scania S 770 V8</h3>
+          <p>Our premier Scandinavian highway cruiser outfitted with the Aurora Highline lightbar package.</p>
+          <ul class="spec-list">
+            <li><span>Chassis</span><strong>6x2/4 Midlift</strong></li>
+            <li><span>Engine</span><strong>770 hp V8</strong></li>
+            <li><span>Transmission</span><strong>Opticruise GRSO925R</strong></li>
+            <li><span>Primary Route</span><strong>Nordic &amp; Baltic Corridors</strong></li>
+          </ul>
+        </div>
+
+        <div class="card" data-category="ets2">
+          <span class="tag tag-ets">ETS2 &bull; Efficiency</span>
+          <h3>Volvo FH16 750</h3>
+          <p>Built for steep alpine grades and refrigerated pharma loads across central and northern Europe.</p>
+          <ul class="spec-list">
+            <li><span>Chassis</span><strong>6x4 Tandem</strong></li>
+            <li><span>Engine</span><strong>750 hp D16K</strong></li>
+            <li><span>Transmission</span><strong>I-Shift 12-Speed</strong></li>
+            <li><span>Primary Route</span><strong>Alps to Oslo</strong></li>
+          </ul>
+        </div>
+
+        <div class="card" data-category="heavy">
+          <span class="tag">Heavy Haul &bull; Oversize</span>
+          <h3>Mercedes-Benz Actros 8x4</h3>
+          <p>Specialized heavy-duty tractor certified for wind turbines, locomotives, and industrial transformers.</p>
+          <ul class="spec-list">
+            <li><span>Chassis</span><strong>8x4 Heavy Duty</strong></li>
+            <li><span>Engine</span><strong>625 hp OM473</strong></li>
+            <li><span>Transmission</span><strong>PowerShift 16-Speed</strong></li>
+            <li><span>Primary Route</span><strong>Special Transport</strong></li>
+          </ul>
+        </div>
+
+        <div class="card" data-category="ats">
+          <span class="tag tag-ats">ATS &bull; Flagship</span>
+          <h3>Kenworth W900 Studio</h3>
+          <p>Classic long-nose American iron customized with ABT midnight-green pinstriping and sleeper comfort.</p>
+          <ul class="spec-list">
+            <li><span>Chassis</span><strong>6x4 Long Frame</strong></li>
+            <li><span>Engine</span><strong>605 hp Cummins X15</strong></li>
+            <li><span>Transmission</span><strong>Eaton Fuller 18-Speed</strong></li>
+            <li><span>Primary Route</span><strong>Pacific Northwest</strong></li>
+          </ul>
+        </div>
+
+        <div class="card" data-category="ats">
+          <span class="tag tag-ats">ATS &bull; Highway</span>
+          <h3>Peterbilt 389 UltraCab</h3>
+          <p>Iconic cross-country hauler favored by our Interstate 90 and Rocky Mountain convoy leads.</p>
+          <ul class="spec-list">
+            <li><span>Chassis</span><strong>6x4 Standard</strong></li>
+            <li><span>Engine</span><strong>600 hp Paccar MX-13</strong></li>
+            <li><span>Transmission</span><strong>Eaton Fuller 18-Speed</strong></li>
+            <li><span>Primary Route</span><strong>Coast-to-Coast Express</strong></li>
+          </ul>
+        </div>
+
+        <div class="card" data-category="heavy">
+          <span class="tag">Heavy Haul &bull; ATS</span>
+          <h3>Western Star 49X SFA</h3>
+          <p>Vocational powerhouse engineered for logging roads, quarry equipment, and Alaskan-style climbs.</p>
+          <ul class="spec-list">
+            <li><span>Chassis</span><strong>8x6 Set-Forward</strong></li>
+            <li><span>Engine</span><strong>605 hp Detroit DD16</strong></li>
+            <li><span>Transmission</span><strong>DT12-OVX Heavy</strong></li>
+            <li><span>Primary Route</span><strong>Idaho &amp; Montana</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="fleet.html">Fleet</a>
+      <a href="convoys.html">Convoys</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="apply.html">Apply Now</a>
+    </div>
+    <p>&copy; 2026 Aurora Borealis Transport (ABT) &mdash; Virtual Trucking Company for ETS2 &amp; ATS. Driven Beneath the Northern Lights.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

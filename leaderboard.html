@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leaderboard | Aurora Borealis Transport</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="aurora-canvas"></canvas>
+  <div class="sky-overlay"></div>
+
+  <header class="navbar">
+    <nav class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ABT</span>
+        <span>Aurora Borealis Transport</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="fleet.html" class="">Fleet</a></li>
+        <li><a href="convoys.html" class="">Convoys</a></li>
+        <li><a href="leaderboard.html" class="active">Leaderboard</a></li>
+        <li><a href="apply.html" class="">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="page-header">
+        <span class="pill">Monthly Telemetry</span>
+        <h1>Top ABT Drivers &mdash; December 2026</h1>
+        <p class="lead">Rankings are compiled from verified real-mile deliveries (under 90 km/h ETS2 / 65 mph ATS speed cap).</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Driver Callsign</th>
+              <th>Division</th>
+              <th>Deliveries</th>
+              <th>Distance Logged</th>
+              <th>On-Time Rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>#1</strong></td>
+              <td>NordicWolf_88</td>
+              <td>ETS2 &amp; Heavy Haul</td>
+              <td>64</td>
+              <td>48,210 km</td>
+              <td>100%</td>
+            </tr>
+            <tr>
+              <td><strong>#2</strong></td>
+              <td>FrostLine_K</td>
+              <td>ATS</td>
+              <td>51</td>
+              <td>42,890 km</td>
+              <td>99.4%</td>
+            </tr>
+            <tr>
+              <td><strong>#3</strong></td>
+              <td>PolarisHauler</td>
+              <td>ETS2</td>
+              <td>49</td>
+              <td>39,405 km</td>
+              <td>98.9%</td>
+            </tr>
+            <tr>
+              <td><strong>#4</strong></td>
+              <td>AuroraLead_Mia</td>
+              <td>Convoy Control</td>
+              <td>44</td>
+              <td>34,120 km</td>
+              <td>100%</td>
+            </tr>
+            <tr>
+              <td><strong>#5</strong></td>
+              <td>GlacierRunner</td>
+              <td>ATS &amp; Heavy Haul</td>
+              <td>38</td>
+              <td>31,750 km</td>
+              <td>98.2%</td>
+            </tr>
+            <tr>
+              <td><strong>#6</strong></td>
+              <td>TundraExpress</td>
+              <td>ETS2</td>
+              <td>35</td>
+              <td>28,600 km</td>
+              <td>99.1%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="fleet.html">Fleet</a>
+      <a href="convoys.html">Convoys</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="apply.html">Apply Now</a>
+    </div>
+    <p>&copy; 2026 Aurora Borealis Transport (ABT) &mdash; Virtual Trucking Company for ETS2 &amp; ATS. Driven Beneath the Northern Lights.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
