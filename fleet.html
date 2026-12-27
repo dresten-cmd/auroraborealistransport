@@ -1,87 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fleet | North Star Logistics</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Viga&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fleet &amp; Liveries | Aurora Borealis Transport</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body>
+<body data-page="fleet.html">
   <header class="site-header">
-    <nav class="nav-container">
-      <a href="index.html" class="brand">
-        <span class="brand-star">&#9733;</span>
-        <span>North Star <span class="accent">Logistics</span></span>
-      </a>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="fleet.html" class="active">Fleet</a></li>
-        <li><a href="convoys.html">Convoys</a></li>
-        <li><a href="apply.html" class="nav-cta">Apply Now</a></li>
-      </ul>
-    </nav>
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">AURORA BOREALIS TRANSPORT</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="routes.html">Routes</a></li>
+          <li><a href="drivers.html">Drivers</a></li>
+          <li><a href="rules.html">Rules</a></li>
+          <li><a href="join.html">Join Us</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="page-banner">
-      <h1>Company <span>Fleet</span></h1>
-      <p>Every North Star rig wears our signature Obsidian Black, Metallic Gold, and Pure White paint scheme.</p>
+  <main class="container">
+    <section class="page-head">
+      <h1>Fleet &amp; Livery Standards</h1>
+      <p class="muted">Approved tractors, paint hex values, and trailer permissions for official dispatches.</p>
     </section>
 
-    <section class="container">
-      <div class="section-title">
-        <h2>American Truck Simulator <span>Lineup</span></h2>
-      </div>
-      <div class="grid-3">
-        <div class="card">
-          <span class="card-tag">ATS</span>
-          <h3>Kenworth W900</h3>
-          <p>Our flagship classic long-nose built for long-haul prestige, flatbed freight, and convoy lead duties.</p>
-        </div>
-        <div class="card">
-          <span class="card-tag">ATS</span>
-          <h3>Peterbilt 389</h3>
-          <p>Iconic American styling paired with high-horsepower heavy haul configurations and custom gold trim.</p>
-        </div>
-        <div class="card">
-          <span class="card-tag">ATS</span>
-          <h3>Freightliner Cascadia</h3>
-          <p>Fuel-efficient, aerodynamic highway cruiser ideal for dedicated dry van and reefer lanes.</p>
-        </div>
-      </div>
+    <section class="grid" aria-label="Livery color palette">
+      <article class="card">
+        <h2>Base Chassis</h2>
+        <p class="muted">Hex <code>#0E1A2B</code> — Deep Nordic Slate</p>
+      </article>
+      <article class="card">
+        <h2>Primary Stripe</h2>
+        <p class="muted">Hex <code>#2EE6A8</code> — Aurora Green</p>
+      </article>
+      <article class="card">
+        <h2>Secondary Accent</h2>
+        <p class="muted">Hex <code>#38BDF8</code> &amp; <code>#8B5CF6</code> — Cyan / Violet</p>
+      </article>
+    </section>
 
-      <div class="section-title" style="margin-top: 3.5rem;">
-        <h2>Euro Truck Simulator 2 <span>Lineup</span></h2>
-      </div>
-      <div class="grid-3">
-        <div class="card">
-          <span class="card-tag">ETS2</span>
-          <h3>Scania S Series</h3>
-          <p>V8-powered flagship cabin offering unmatched comfort, lighting packages, and highway presence.</p>
-        </div>
-        <div class="card">
-          <span class="card-tag">ETS2</span>
-          <h3>Volvo FH16</h3>
-          <p>Our top choice for heavy cargo, Scandinavian corridors, and steep alpine climbs across Europe.</p>
-        </div>
-        <div class="card">
-          <span class="card-tag">ETS2</span>
-          <h3>DAF XG+</h3>
-          <p>Spacious, modern European cruiser designed for long-distance regional and international freight.</p>
-        </div>
-      </div>
+    <section class="card table-wrap" aria-label="Approved trucks">
+      <h2>Approved Tractors</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Division</th>
+            <th>Recommended Models</th>
+            <th>Chassis / Cab</th>
+            <th>DLC Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Long-Haul Line</td>
+            <td>Scania S / Volvo FH16</td>
+            <td>4x2 or 6x2 Taglift</td>
+            <td>Base + FH Tuning Pack optional</td>
+          </tr>
+          <tr>
+            <td>Arctic &amp; Cold Chain</td>
+            <td>Scania R / MAN TGX</td>
+            <td>6x4</td>
+            <td>Scandinavia / Nordic Horizons</td>
+          </tr>
+          <tr>
+            <td>Heavy &amp; Special</td>
+            <td>Volvo FH16 / Mercedes Actros</td>
+            <td>8x4 Heavy Haul</td>
+            <td>Heavy Cargo Pack (convoy-approved)</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 <span>North Star Logistics</span>. All Rights Reserved. | ATS &amp; ETS2 Virtual Trucking Company</p>
+    <div class="container">Aurora Borealis Transport VTC — Built on GitHub Pages.</div>
   </footer>
-
-  <script src="script.js"></script>
+  <script src="assets/js/nav.js"></script>
 </body>
 </html>
